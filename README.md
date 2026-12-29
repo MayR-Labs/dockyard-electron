@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This is the first Dockyard, and it is archived.** Dockyard was written anew: [**MayR-Labs/dockyard-go**](https://github.com/MayR-Labs/dockyard-go).
+>
+> The new one has separate logins, workspaces, profiles, split view, ⌘K and apps that go to sleep. It doesn't take over the data of this one. This version gets no more updates, also not the security updates of its Chromium, so please move to the new one.
+
 <p align="center">
   <img src="assets/icons/icon.png" alt="Dockyard icon" width="120" />
 </p>
